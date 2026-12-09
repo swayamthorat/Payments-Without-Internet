@@ -1,4 +1,4 @@
-j
+.j
   <a href="https://www.flowpayup.com/"><picture><source media="(prefers-color-scheme: light)" srcset="docs/readme/wordmark-light-theme.png"><img src="docs/readme/wordmark-white.png" width="200" alt="Flowpay"></picture></a>
 </p>
 
